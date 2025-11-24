@@ -1,0 +1,122 @@
+# depslib dependency file v1.0
+1761404076 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\main.cpp
+	<iostream>
+	"AutomovilesImporte.h"
+	"Clientes.h"
+	"Fechas.h"
+	<vector>
+
+1761404076 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\automovilesimporte.h
+	<iostream>
+	"Fechas.h"
+
+1761571450 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\include\fechas.h
+	<iostream>
+
+1761571444 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\include\clientes.h
+	<iostream>
+	"Fechas.h"
+
+1761571446 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\src\automovilesimporte.cpp
+	"AutomovilesImporte.h"
+	<iostream>
+
+1761571449 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\src\fechas.cpp
+	"Fechas.h"
+	<iostream>
+	<string>
+
+1761571442 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\src\clientes.cpp
+	"Clientes.h"
+	<iostream>
+
+1761571447 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\include\automovilesimporte.h
+	<iostream>
+	"Fechas.h"
+
+1763315278 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\src\clientes.cpp
+	"Clientes.h"
+	<iostream>
+
+1763315257 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\include\clientes.h
+	<iostream>
+	"Fechas.h"
+
+1763315348 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\include\fechas.h
+	<iostream>
+
+1763663569 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\src\fechas.cpp
+	"Fechas.h"
+	<iostream>
+	<string>
+
+1763502629 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\src\automovilesimporte.cpp
+	"AutomovilesImporte.h"
+	<iostream>
+
+1763504473 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\include\automovilesimporte.h
+	<iostream>
+	"Fechas.h"
+
+1763241175 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\main.cpp
+	<iostream>
+	"AutomovilesImporte.h"
+	"Clientes.h"
+	"Fechas.h"
+	"Sedan.h"
+	"SUV.h"
+	"Deportivo.h"
+	<vector>
+	<conio.h>
+
+1763315167 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\deportivo.cpp
+	"Deportivo.h"
+	<iostream>
+
+1763315147 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\deportivo.h
+	<iostream>
+	"Vehiculo.h"
+
+1763315094 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\vehiculo.h
+	<iostream>
+	"AutomovilesImporte.h"
+
+1763157915 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\sedan.h
+	<iostream>
+	"Vehiculo.h"
+
+1763315218 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\suv.h
+	<iostream>
+	"Vehiculo.h"
+
+1763315093 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\vehiculo.cpp
+	"Vehiculo.h"
+	"iostream"
+
+1763315223 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\sedan.cpp
+	"iostream"
+
+1763315089 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\suv.cpp
+	"SUV.h"
+	<iostream>
+
+1763663569 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\administrador.cpp
+	"Administrador.h"
+	<iostream>
+
+1763663569 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\administrador.h
+	<iostream>
+
+1763663580 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\financiero.cpp
+	"Financiero.h"
+	<iostream>
+
+1763663569 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\financiero.h
+	"Administrador.h"
+
+1763663569 source:d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\vendedor.cpp
+	"Vendedor.h"
+
+1763663569 d:\users\windows 10\desktop\universidad desarrollo de software j.j.c.d\semestre 2\programacion\aprendizaje c++\video lasso\clases\tallerfinal\concesionario v1.1\vendedor.h
+	"Administrador.h"
+
